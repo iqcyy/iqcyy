@@ -109,10 +109,6 @@
     <rect x="230" y="308" width="8" height="14" fill="#d0d0d0" class="cursor"/>
   </g>
 
-  <g class="post">
 
-   <text x="24" y="352"  class="mono label">  discord </text>
-    <text x="356" y="352" class="mono dim">→ </text>
-      <text x="90" y="352" class="mono blue">cloxyowo</text>
   </g>
 </svg>
